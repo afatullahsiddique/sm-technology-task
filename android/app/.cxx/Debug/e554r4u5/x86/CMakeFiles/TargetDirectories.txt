@@ -1,0 +1,2 @@
+/home/farabi/ItWayBD/mac-resellerr/android/app/.cxx/Debug/e554r4u5/x86/CMakeFiles/edit_cache.dir
+/home/farabi/ItWayBD/mac-resellerr/android/app/.cxx/Debug/e554r4u5/x86/CMakeFiles/rebuild_cache.dir

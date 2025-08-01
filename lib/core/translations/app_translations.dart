@@ -1,0 +1,12 @@
+import 'package:get/get.dart';
+
+import 'bn_bd.dart';
+import 'en_us.dart';
+
+class AppTranslations extends Translations {
+  @override
+  Map<String, Map<String, String>> get keys => {
+        "en_US": EnUs.values,
+        "bn_BD": BnBd.values,
+      };
+}

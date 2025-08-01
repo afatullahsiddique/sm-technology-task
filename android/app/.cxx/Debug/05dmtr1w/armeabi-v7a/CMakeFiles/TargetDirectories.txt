@@ -1,0 +1,2 @@
+/home/farabi/Downloads/test/android/app/.cxx/Debug/05dmtr1w/armeabi-v7a/CMakeFiles/edit_cache.dir
+/home/farabi/Downloads/test/android/app/.cxx/Debug/05dmtr1w/armeabi-v7a/CMakeFiles/rebuild_cache.dir

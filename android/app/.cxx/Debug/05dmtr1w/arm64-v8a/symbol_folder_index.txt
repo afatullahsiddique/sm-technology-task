@@ -1,0 +1,1 @@
+/home/farabi/Downloads/test/build/app/intermediates/cxx/Debug/05dmtr1w/obj/arm64-v8a

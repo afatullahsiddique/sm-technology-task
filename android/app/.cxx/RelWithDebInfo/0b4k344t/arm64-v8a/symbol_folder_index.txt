@@ -1,0 +1,1 @@
+/home/farabi/ItWayBD/mac-reseller-admin/build/app/intermediates/cxx/RelWithDebInfo/0b4k344t/obj/arm64-v8a

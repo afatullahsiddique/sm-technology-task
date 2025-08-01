@@ -1,0 +1,1 @@
+/home/farabi/ItWayBD/mac-resellerr/build/app/intermediates/cxx/Debug/e554r4u5/obj/arm64-v8a
